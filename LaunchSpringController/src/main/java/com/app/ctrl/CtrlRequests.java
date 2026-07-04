@@ -8,7 +8,7 @@ import org.springframework.web.bind.annotation.RestController;
 import org.springframework.web.client.RestTemplate;
 
 @RestController
-@CrossOrigin(origins = "http://localhost:5173")
+@CrossOrigin(origins = {"http://localhost:5173", "https://symmetrical-space-sniffle-r9r6p67xpxgfpx75-5173.app.github.dev"})
 public class CtrlRequests {
 
     //No SQL
